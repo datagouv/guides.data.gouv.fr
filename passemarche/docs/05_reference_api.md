@@ -466,6 +466,8 @@ Content-Type: application/json
 
 **Lots choisis sur la plateforme** : avec `"application_mode": "solo"`, les `lot_ids` transmis sont repris en lecture seule et le candidat reste en candidature individuelle. Avec `"groupement"`, `lot_ids` n'est pas pris en compte : la répartition des lots entre le mandataire et les co-traitants se fait dans Passe Marché. Un nouvel appel en `"solo"` pour le même SIRET remplace la sélection. Le détail est dans « Flux candidat », section « Transmettre les lots choisis sur la plateforme ».
 
+Un appel sans `lot_ids` rend la sélection à nouveau modifiable par le candidat dans Passe Marché : les lots déjà choisis sont conservés. Après la date limite de dépôt, envoyer des lots différents de ceux de la candidature déposée renvoie une erreur `422` (`errors.lot_ids`) ; renvoyer les mêmes lots renvoie la candidature normalement.
+
 **Réponse de Succès (201)**
 
 ```json
