@@ -15,14 +15,19 @@ L’attribution d’un DOI facilite la citation des données dans les travaux de
 
 ### Citer un jeu de données
 
-Utilisez le DOI lorsqu’il est disponible. Complétez la citation avec les informations suivantes :
+Utilisez le DOI lorsqu’il est disponible. Il facilite une citation durable, sans être indispensable.
+
+Complétez la citation avec les informations suivantes :
 
 * le producteur ou l’organisation qui publie le jeu de données ;
 * le titre du jeu de données ;
 * sa date de publication ou de mise à jour, lorsqu’elle est disponible ;
-* le DOI du jeu de données.
+* le DOI du jeu de données, lorsqu’il existe ;
+* sinon, l’identifiant unique du jeu de données.
 
-Le DOI pointe vers une adresse pérenne. Il reste le meilleur identifiant à utiliser pour référencer le jeu de données.
+Le DOI pointe vers une adresse pérenne. Il reste l’identifiant à privilégier pour référencer un jeu de données.
+
+Lorsqu’un DOI n’est pas disponible, l’identifiant unique permet d’identifier précisément le jeu de données cité. Il constitue une alternative fiable pour compléter la référence.
 
 ### Trouver ou demander un DOI
 
