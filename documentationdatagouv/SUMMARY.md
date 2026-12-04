@@ -23,7 +23,7 @@
 * [Publier un jeu de données](jeux-de-donnees/publier-un-jeu-de-donnees.md)
 * [Ressource communautaire](jeux-de-donnees/ressource-communautaire.md)
 * [Modifier un jeu de données](jeux-de-donnees/modifier-un-jeu-de-donnees.md)
-* [Citer un jeu de données](jeux-de-donnees/citer-un-jeu-de-donnees.md)
+* [Associer un DOI à un jeu de données](jeux-de-donnees/associer-un-doi-a-un-jeu-de-donnees.md)
 
 ## API
 
@@ -34,6 +34,7 @@
 
 * [Publier une réutilisation](reutilisations/publier-une-reutilisation.md)
 * [Modifier une réutilisation](reutilisations/modifier-une-reutilisation.md)
+* [Citer un jeu de données](reutilisations/citer-un-jeu-de-donnees.md)
 
 ## API DE DATA.GOUV.FR
 

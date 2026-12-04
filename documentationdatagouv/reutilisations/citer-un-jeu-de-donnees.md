@@ -32,4 +32,6 @@ Le DOI apparaît dans l’onglet **Informations** de la page du jeu de données.
 
 S’il n’est pas affiché, vous pouvez demander la création d’un DOI pour ce jeu de données.
 
+Consultez [associer-un-doi-a-un-jeu-de-donnees.md](../jeux-de-donnees/associer-un-doi-a-un-jeu-de-donnees.md "mention") pour connaître les conditions, la procédure de demande et ses conséquences.
+
 Pour les jeux de données moissonnés depuis une autre plateforme, le DOI est récupéré avec les métadonnées lorsqu’il est disponible sur la plateforme source.
