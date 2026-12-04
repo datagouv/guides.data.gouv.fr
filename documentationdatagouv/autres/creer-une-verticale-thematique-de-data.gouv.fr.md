@@ -31,6 +31,7 @@ Exemples actuels :
 * 🎭 [culture.data.gouv.fr](https://culture.data.gouv.fr/)
 * 🚛 [logistique.data.gouv.fr](https://logistique.data.gouv.fr/)
 * 🤝 [solidarites.data.gouv.fr](https://solidarites.data.gouv.fr/)
+* 🏠 <a href="http://accessibilite.data.gouv.fr/" target="_blank">accessibilite.data.gouv.fr</a>&#x20;
 
 Les verticales sont nées d’un partenariat entre **data.gouv.fr** (DINUM) et plusieurs acteurs publics, notamment le **CGDD** (Commissariat général au développement durable, Ministère de la transition écologique) et **l’Ecolab**.
 
