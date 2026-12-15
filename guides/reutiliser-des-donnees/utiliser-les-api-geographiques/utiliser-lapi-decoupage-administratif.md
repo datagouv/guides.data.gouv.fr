@@ -287,4 +287,13 @@ Partout où vous le pouvez, utilisez le code INSEE du COG ([Code Officiel Géogr
 
 Avec l'API Découpage Administratif, cette complexité du COG est cachée. Si vous avez des besoins avancés, vous pouvez utiliser soit [les fichiers du COG](https://www.insee.fr/fr/information/2560452) soit pour une recherche ponctuel, passer par [l'interface de recherche de commune](https://www.insee.fr/fr/recherche/recherche-geographique?debut=0).
 
+**Distinguer un code postal d’un code INSEE**
+
+La valeur `38110` illustre pourquoi ces deux champs doivent rester distincts :
+
+* [Rechercher le code postal `38110`](https://geo.api.gouv.fr/communes?codePostal=38110&fields=nom,code,codesPostaux) renvoie plusieurs communes, dont La Tour-du-Pin.
+* [Rechercher le code INSEE `38110`](https://geo.api.gouv.fr/communes?code=38110&fields=nom,code,codesPostaux) renvoie Chuzelles, dont le code postal est `38200`.
+
+Pour rapprocher deux fichiers, utilisez le code INSEE comme clé de commune. Utilisez le code postal pour filtrer les adresses et conservez les résultats multiples. Dans [l’exemple interactif des bibliothèques de l’Isère](https://spreadsheettoapp.ai/case-studies/isere-library-directory#communes-et-codes-postaux), le filtre postal `38110` conserve dix fiches dans dix communes de l’extrait du Département, tandis que la recherche par code INSEE retrouve la fiche de Chuzelles. Le CSV téléchargeable permet de retrouver les deux champs dans les lignes sources.
+
 </details>
