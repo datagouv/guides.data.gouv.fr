@@ -289,7 +289,7 @@ Avec l'API Découpage Administratif, cette complexité du COG est cachée. Si vo
 
 **Distinguer un code postal d’un code INSEE**
 
-La valeur `38110` illustre pourquoi ces deux champs doivent rester distincts :
+Les deux requêtes avec la valeur `38110` donnent des résultats différents.
 
 * [Rechercher le code postal `38110`](https://geo.api.gouv.fr/communes?codePostal=38110&fields=nom,code,codesPostaux) renvoie plusieurs communes, dont La Tour-du-Pin.
 * [Rechercher le code INSEE `38110`](https://geo.api.gouv.fr/communes?code=38110&fields=nom,code,codesPostaux) renvoie Chuzelles, dont le code postal est `38200`.
