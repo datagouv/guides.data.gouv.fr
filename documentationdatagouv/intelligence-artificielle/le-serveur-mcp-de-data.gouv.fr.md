@@ -5,12 +5,7 @@ icon: mcp
 
 # Le serveur MCP de data.gouv.fr
 
-[Le serveur MCP de data.gouv.fr](https://github.com/datagouv/datagouv-mcp) est une expérimentation de l’équipe data.gouv.fr autour du protocole [**Model Context Protocol**](https://modelcontextprotocol.io/docs/getting-started/intro). Il permet à un assistant conversationnel compatible MCP de rechercher des jeux de données, d’explorer le catalogue et d’analyser des ressources en langage naturel. Selon l’outil, on parle indifféremment de **serveur MCP** ou de **connecteur** — les deux désignent la même connexion à data.gouv.fr. Une instance publique est disponible pour tous, sans restriction d’accès.
-
-{% hint style="info" %}
-[Le serveur MCP](https://github.com/datagouv/datagouv-mcp) est encore **expérimental**. Le périmètre, les usages et la configuration peuvent évoluer.\
-[Vos retours](https://tally.so/r/KYMboX) sont les bienvenus !
-{% endhint %}
+[Le serveur MCP de data.gouv.fr](https://github.com/datagouv/datagouv-mcp) utilise le protocole [**Model Context Protocol**](https://modelcontextprotocol.io/docs/getting-started/intro). Il permet à un assistant conversationnel compatible MCP de rechercher des jeux de données, d’explorer le catalogue et d’analyser des ressources en langage naturel. Selon l’outil, on parle indifféremment de **serveur MCP** ou de **connecteur** — les deux désignent la même connexion à data.gouv.fr. Une instance publique est disponible pour tous, sans restriction d’accès. [Vos retours](https://tally.so/r/KYMboX) sont les bienvenus.
 
 {% hint style="warning" %}
 Comme pour tout usage de LLM, les réponses peuvent être incomplètes, erronées ou inclure des **hallucinations** (informations inventées par le modèle). Vérifiez toujours les résultats avant réutilisation.
