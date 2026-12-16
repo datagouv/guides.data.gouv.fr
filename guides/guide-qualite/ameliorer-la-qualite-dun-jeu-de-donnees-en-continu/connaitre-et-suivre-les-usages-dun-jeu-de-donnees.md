@@ -22,7 +22,7 @@ Il est possible de combiner approches quantitatives et qualitatives pour cerner 
 
 Selon les moyens disponibles, plusieurs leviers sont disponibles :
 
-* **Mesurer les volumes d'usage** : en suivant les [métriques des jeux de données publiés proposés par data.gouv.fr](https://stats.data.gouv.fr/) ou sur son propre portail (nombre de consultations, nombre de téléchargements, nombre de réutilisations, etc.).
+* **Mesurer les volumes d'usage** : en suivant les [métriques des jeux de données publiés proposés par data.gouv.fr](https://stats.data.gouv.fr/) ou sur son propre portail (nombre de consultations, nombre de téléchargements, nombre de réutilisations, etc.). Les visites et les téléchargements peuvent aussi être récupérés de manière automatisée avec l'[API Metrics](https://guides.data.gouv.fr/api-de-data.gouv.fr/api-metrics).
 * **Répondre aux commentaires et aux questions soumis sur data.gouv.fr**, dans lesquels les réutilisateurs font régulièrement remonter leurs besoins. D'après [l'analyse réalisée par des étudiantes et des étudiants de l'Université Bordeaux Montaigne](https://www.data.gouv.fr/fr/posts/que-se-dit-il-dans-les-commentaires-sur-data-gouv-fr/), sur data.gouv.fr, de nombreux commentaires peuvent être catégorisés comme relevant de problématiques d'accessibilité, suivie de celles d'actualisation des données puis des questions de fiabilité et d'exploitabilité des données.
 
 <figure><img src="../../.gitbook/assets/Apr-28-2023 16-39-21 (1).gif" alt=""><figcaption><p>Echantillon de discussions sur le jeu de données "Demandes de valeur foncière"</p></figcaption></figure>
