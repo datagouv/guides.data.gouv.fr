@@ -7,6 +7,7 @@
 
 * [Créer un compte utilisateur](compte-utilisateur/creer-un-compte-utilisateur.md)
 * [Suivre vos contenus publiés](compte-utilisateur/suivre-vos-contenus-publies.md)
+* [Gérer vos notifications](compte-utilisateur/gerer-vos-notifications.md)
 
 ## ORGANISATIONS
 
@@ -22,6 +23,7 @@
 * [Publier un jeu de données](jeux-de-donnees/publier-un-jeu-de-donnees.md)
 * [Ressource communautaire](jeux-de-donnees/ressource-communautaire.md)
 * [Modifier un jeu de données](jeux-de-donnees/modifier-un-jeu-de-donnees.md)
+* [Associer un DOI à un jeu de données](jeux-de-donnees/associer-un-doi-a-un-jeu-de-donnees.md)
 
 ## API
 
@@ -32,6 +34,7 @@
 
 * [Publier une réutilisation](reutilisations/publier-une-reutilisation.md)
 * [Modifier une réutilisation](reutilisations/modifier-une-reutilisation.md)
+* [Citer un jeu de données](reutilisations/citer-un-jeu-de-donnees.md)
 
 ## API DE DATA.GOUV.FR
 
@@ -57,6 +60,7 @@
   * [avatars](api-de-data.gouv.fr/reference/avatars.md)
   * [harvest](api-de-data.gouv.fr/reference/harvest.md)
   * [dataservices](api-de-data.gouv.fr/reference/dataservices.md)
+* [Interroger le contenu d'un fichier avec l'API tabulaire](api-de-data.gouv.fr/api-tabulaire.md)
 * [Télécharger le catalogue de données de data.gouv.fr](api-de-data.gouv.fr/telecharger-le-catalogue-de-donnees-de-data.gouv.fr.md)
 * [Accéder au catalogue via SPARQL](api-de-data.gouv.fr/acceder-au-catalogue-via-sparql.md)
 
@@ -75,6 +79,7 @@
 * [Le serveur MCP de data.gouv.fr](intelligence-artificielle/le-serveur-mcp-de-data.gouv.fr.md)
 * [Le skill data.gouv.fr](intelligence-artificielle/le-skill-data.gouv.fr.md)
 * [Le CLI data.gouv.fr](intelligence-artificielle/le-cli-data.gouv.fr.md)
+* [L’assistant d’exploration des données peut faire des erreurs](intelligence-artificielle/lassistant-dexploration-des-donnees-peut-faire-des-erreurs.md)
 
 ## Données spécifiques
 
@@ -88,6 +93,7 @@
 ## Autres
 
 * [Créer une verticale thématique de data.gouv.fr](autres/creer-une-verticale-thematique-de-data.gouv.fr.md)
+* [Synchronisation avec cartes.gouv.fr](autres/synchronisation-avec-cartes.gouv.fr.md)
 * [Catalogage de données - GRIST](autres/catalogage-de-donnees-grist.md)
 * [Outils pour les administrations](autres/outils-pour-les-administrations/README.md)
   * [Doctrine des API](autres/outils-pour-les-administrations/doctrine-des-api.md)

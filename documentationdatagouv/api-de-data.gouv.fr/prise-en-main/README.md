@@ -19,6 +19,10 @@ Une API est une interface, un contrat passé entre deux systèmes informatiques 
 L’API de data.gouv.fr propose également des fonctionnalités complémentaires à la publication de jeux de données comme la possibilité de récupérer les métadonnées des jeux de données ou de fichiers ou encore d'accéder au contenu des fichiers d’un jeu de données.
 
 {% hint style="info" %}
+Pour interroger le contenu d'un fichier (CSV, Excel, Parquet…) plutôt que le catalogue, utilisez l'[API tabulaire](../api-tabulaire.md).
+{% endhint %}
+
+{% hint style="info" %}
 **Quand utiliser l’API de data.gouv.fr ?**
 
 À la différence du mode de mise à disposition directe des données sur data.gouv.fr, l’utilisation de l’API permet de réaliser des actions de manière automatisée depuis votre ordinateur ou vos serveurs.\

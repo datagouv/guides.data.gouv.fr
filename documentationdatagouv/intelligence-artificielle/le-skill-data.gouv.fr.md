@@ -5,7 +5,7 @@ icon: markdown
 
 # Le skill data.gouv.fr
 
-Le [skill data.gouv.fr](https://github.com/datagouv/datagouv-skill) est une documentation structurée pour aider un assistant IA à utiliser plus efficacement les APIs de la plateforme ([catalogue](../api-de-data.gouv.fr/reference/README.md), [métriques](https://metric-api.data.gouv.fr/api/doc) et [données tabulaires](https://tabular-api.data.gouv.fr/api/doc)).
+Le [skill data.gouv.fr](https://github.com/datagouv/datagouv-skill) est une documentation structurée pour aider un assistant IA à utiliser plus efficacement les APIs de la plateforme ([catalogue](../api-de-data.gouv.fr/reference/README.md), [métriques](https://metric-api.data.gouv.fr/api/doc) et [données tabulaires](https://www.data.gouv.fr/dataservices/api-tabulaire-data-gouv-fr-beta)).
 
 {% hint style="info" %}
 [Le skill](https://github.com/datagouv/datagouv-skill) est encore **expérimental**. Le contenu, les usages et la configuration peuvent évoluer.\

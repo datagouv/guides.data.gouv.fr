@@ -60,6 +60,7 @@
   * [avatars](api-de-data.gouv.fr/reference/avatars.md)
   * [harvest](api-de-data.gouv.fr/reference/harvest.md)
   * [dataservices](api-de-data.gouv.fr/reference/dataservices.md)
+* [Interroger le contenu d'un fichier avec l'API tabulaire](api-de-data.gouv.fr/api-tabulaire.md)
 * [Télécharger le catalogue de données de data.gouv.fr](api-de-data.gouv.fr/telecharger-le-catalogue-de-donnees-de-data.gouv.fr.md)
 * [Accéder au catalogue via SPARQL](api-de-data.gouv.fr/acceder-au-catalogue-via-sparql.md)
 

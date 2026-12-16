@@ -14,7 +14,7 @@ Sur data.gouv.fr, l'appellation "tabulaire" regroupe plusieurs formats de donné
 Les fichiers csv et xls(x) sont traités de la même façon par data.gouv.fr et, sous réserve de bonne structure (pas de lignes parasites, même nombre de colonnes pour chaque ligne...), ces fichiers sont convertis automatiquement :
 
 * en parquet (s'ils comportent assez de lignes, le format parquet étant réellement intéressant pour des gros volumes) ; les types de colonnes sont détectés par [notre brique d'analyse](https://github.com/datagouv/csv-detective).
-* en une table en base de données, qui est ensuite exposée par API (voir la documentation de [l'API tabulaire](https://www.data.gouv.fr/dataservices/673b0e6774a23d9eac2af8ce)) ; cette conversion est utilisée pour afficher la prévisualisation des données dans l'onglet "Aperçu" d'une ressource.
+* en une table en base de données, qui est ensuite exposée par API (voir le [guide de prise en main](https://guides.data.gouv.fr/api-de-data.gouv.fr/api-tabulaire) et la documentation de [l'API tabulaire](https://www.data.gouv.fr/dataservices/api-tabulaire-data-gouv-fr-beta)) ; cette conversion est utilisée pour afficher la prévisualisation des données dans l'onglet "Aperçu" d'une ressource.
 * si notre brique d'analyse détecte des coordonnées géographiques (deux colonnes `latitude` et `longitude`, ou une seule colonne `latitude+longitude`), en GeoJSON, puis en PMTiles (voir les détails de ces formats ci-dessous).
 
 Les fichiers parquet sont uniquement convertis en une table en base de données pour exposition par l'API tabulaire.
